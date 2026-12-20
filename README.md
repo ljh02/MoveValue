@@ -48,17 +48,15 @@
 
 ## 서비스 구현 화면
 
-**삼성전자서비스 광진센터(서울 광진구 능동 315-18)**로 출근하는 신혼부부를 가정하고, 전세 예산을 **5억 원**으로 설정해 단지를 비교하였다.
+**삼성전자서비스 광진센터(서울 광진구 능동 315-18)**로 출근하는 1인 가구를 가정하고, 전세 예산을 8억 원으로 설정해 아파트를 비교하였다.
 
-| ① 지도에서 추천 단지 확인 | ② 단지별 추정 시세와 전세가율 확인 |
+| ① 서울 아파트 지도와 조건 설정 | ② 서울숲아이파크 추천 근거 확인 |
 | :---: | :---: |
-| [<img src="docs/images/recommendation-map.jpg" width="410" alt="신혼 가구의 가중치를 적용한 추천 순위와 서울 지도 위 단지 위치">](docs/images/recommendation-map.jpg) | [<img src="docs/images/apartment-detail.jpg" width="410" alt="광진센터 주소를 입력한 조건과 성수2차대우의 추정 시세 및 전세가율">](docs/images/apartment-detail.jpg) |
+| [<img src="docs/images/seoul-map.jpg" width="410" alt="서울시 자치구별 아파트 분포와 예산·목적지·가구 유형 입력 화면">](docs/images/seoul-map.jpg) | [<img src="docs/images/apartment-match.png" width="410" alt="광진센터 주소를 입력한 뒤 서울숲아이파크의 항목별 점수와 AI 요약을 확인하는 화면">](docs/images/apartment-match.png) |
 
-| ③ 관심 단지 비교 | ④ AI 에이전트에 전세 위험 질문 |
+| ③ 즐겨찾기에 저장한 단지 비교 | ④ 추천 순위 확인 및 AI 상담 질문 선택 |
 | :---: | :---: |
-| [<img src="docs/images/apartment-comparison.jpg" width="410" alt="성수2차대우, 서울숲대림아파트, 왕십리삼성의 예상 통근 시간과 전세가 비교">](docs/images/apartment-comparison.jpg) | [<img src="docs/images/jeonse-chat.jpg" width="410" alt="성수2차대우의 전세가율과 공시가격 대비 보증금 비율을 설명하는 규칙 기반 답변">](docs/images/jeonse-chat.jpg) |
-
-> 시연 화면의 가격과 통근 시간은 추정치이며, 질의응답은 규칙 기반 모드로 실행하였다.
+| [<img src="docs/images/favorites.png" width="410" alt="즐겨찾기에 저장한 두 단지의 가격과 통근 시간, 전세가율 비교표">](docs/images/favorites.png) | [<img src="docs/images/agent-questions.png" width="310" alt="서울숲아이파크가 첫 번째로 표시된 추천 목록과 전세 위험 및 추천 근거에 대한 질문 선택 화면">](docs/images/agent-questions.png) |
 
 ## 기대 효과
 
