@@ -48,13 +48,17 @@
 
 ## 서비스 구현 화면
 
-| ① 지도에서 추천 단지 확인 | ② 단지별 가격과 거래 내역 확인 |
+**삼성전자서비스 광진센터(서울 광진구 능동 315-18)**로 출근하는 신혼부부를 가정하고, 전세 예산을 **5억 원**으로 설정해 단지를 비교하였다.
+
+| ① 지도에서 추천 단지 확인 | ② 단지별 추정 시세와 전세가율 확인 |
 | :---: | :---: |
-| <img src="deliverables/screenshots/03-recommendation-results.png" width="410" alt="예산과 가중치에 따른 추천 순위와 지도 위 단지 위치"> | <img src="deliverables/screenshots/05-property-dashboard.png" width="410" alt="선택한 단지의 세대 수와 면적, 추정 매매가 및 전월세 정보"> |
+| [<img src="docs/images/recommendation-map.jpg" width="410" alt="신혼 가구의 가중치를 적용한 추천 순위와 서울 지도 위 단지 위치">](docs/images/recommendation-map.jpg) | [<img src="docs/images/apartment-detail.jpg" width="410" alt="광진센터 주소를 입력한 조건과 성수2차대우의 추정 시세 및 전세가율">](docs/images/apartment-detail.jpg) |
 
 | ③ 관심 단지 비교 | ④ AI 에이전트에 전세 위험 질문 |
 | :---: | :---: |
-| <img src="deliverables/screenshots/07-candidate-comparison.png" width="410" alt="즐겨찾기에 저장한 단지의 통근 시간과 가격, 전세가율을 나란히 비교한 표"> | <img src="deliverables/screenshots/09-ai-agent-qa.png" width="410" alt="선택한 단지의 전세가율과 보증금 비율을 근거로 확인할 사항을 설명하는 답변"> |
+| [<img src="docs/images/apartment-comparison.jpg" width="410" alt="성수2차대우, 서울숲대림아파트, 왕십리삼성의 예상 통근 시간과 전세가 비교">](docs/images/apartment-comparison.jpg) | [<img src="docs/images/jeonse-chat.jpg" width="410" alt="성수2차대우의 전세가율과 공시가격 대비 보증금 비율을 설명하는 규칙 기반 답변">](docs/images/jeonse-chat.jpg) |
+
+> 시연 화면의 가격과 통근 시간은 추정치이며, 질의응답은 규칙 기반 모드로 실행하였다.
 
 ## 기대 효과
 
