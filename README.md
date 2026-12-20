@@ -56,7 +56,7 @@
 
 | ③ 즐겨찾기에 저장한 단지 비교 | ④ 추천 순위 확인 및 AI 상담 질문 선택 |
 | :---: | :---: |
-| [<img src="docs/images/favorites.png" width="410" alt="즐겨찾기에 저장한 두 단지의 가격과 통근 시간, 전세가율 비교표">](docs/images/favorites.png) | [<img src="docs/images/agent-questions.png" width="310" alt="서울숲아이파크가 첫 번째로 표시된 추천 목록과 전세 위험 및 추천 근거에 대한 질문 선택 화면">](docs/images/agent-questions.png) |
+| [<img src="docs/images/favorites.jpg" width="410" alt="성수두산위브와 서울숲아이파크의 추정 매매가·전세가, 통근 시간, 전세가율 비교표">](docs/images/favorites.jpg) | [<img src="docs/images/agent-questions.png" width="310" alt="서울숲아이파크가 첫 번째로 표시된 추천 목록과 전세 위험 및 추천 근거에 대한 질문 선택 화면">](docs/images/agent-questions.png) |
 
 ## 기대 효과
 
