@@ -48,8 +48,6 @@
 
 ## 서비스 구현 화면
 
-**삼성전자서비스 광진센터(서울 광진구 능동 315-18)**로 출근하는 1인 가구를 가정하고, 전세 예산을 8억 원으로 설정해 아파트를 비교하였다.
-
 | ① 서울 아파트 지도와 조건 설정 | ② 서울숲아이파크 추천 근거 확인 |
 | :---: | :---: |
 | [<img src="docs/images/seoul-map.jpg" width="410" alt="서울시 자치구별 아파트 분포와 예산·목적지·가구 유형 입력 화면">](docs/images/seoul-map.jpg) | [<img src="docs/images/apartment-match.png" width="410" alt="광진센터 주소를 입력한 뒤 서울숲아이파크의 항목별 점수와 AI 요약을 확인하는 화면">](docs/images/apartment-match.png) |
